@@ -104,7 +104,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-t2": {
   "subject": "fil",
@@ -205,7 +205,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-t3": {
   "subject": "fil",
@@ -306,7 +306,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-posverdad": {
   "subject": "fil",
@@ -391,7 +391,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-ramas": {
   "subject": "fil",
@@ -479,7 +479,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-mito-logos": {
   "subject": "fil",
@@ -566,7 +566,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-natur-cultura": {
   "subject": "fil",
@@ -645,7 +645,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-cuerpo-mente": {
   "subject": "fil",
@@ -736,7 +736,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-t4": {
   "subject": "fil",
@@ -864,7 +864,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-t5": {
   "subject": "fil",
@@ -997,7 +997,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-t6": {
   "subject": "fil",
@@ -1125,7 +1125,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-t7": {
   "subject": "fil",
@@ -1266,7 +1266,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-metafisica": {
   "subject": "fil",
@@ -1394,7 +1394,7 @@ const INFOGRAFIAS = {
     ]
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  },
  "fil-conocer": {
   "subject": "fil",
@@ -1478,9 +1478,9 @@ const INFOGRAFIAS = {
     "type": "quote",
     "label": "La síntesis de Kant",
     "big": "Sin sentidos, vacío; sin razón, ciego",
-    "text": "Kant unió ambas fuentes: el conocimiento necesita los <b>datos de los sentidos</b> y las <b>formas de la razón</b>. «Los conceptos sin intuiciones son vacíos; las intuiciones sin conceptos, ciegas.»"
+    "text": "Kant unió ambas fuentes: el conocimiento necesita los <b>datos de los sentidos</b> y las <b>formas de la razón</b>. «Los pensamientos sin contenido son vacíos; las intuiciones sin conceptos, ciegas.»"
    }
   ],
-  "foot": "AULA DE FILOSOFÍA · IES MARTÍN DE BERTENDONA · Filosofía 1.º Bachillerato"
+  "foot": "AULA DE FILOSOFÍA · Filosofía 1.º Bachillerato"
  }
 };

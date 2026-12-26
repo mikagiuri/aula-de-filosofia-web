@@ -9667,7 +9667,7 @@ const QUIZZES = {
     "fb": "El primer principio de Rawls es el de las libertades: un sistema de iguales libertades básicas compatible con la libertad de todos."
    },
    {
-    "q": "En la clasificación griega, cada forma recta de gobierno tiene su versión corrupta. La que corresponde a la democracia es...",
+    "q": "En los manuales, la forma desviada de la república (politeia) de Aristóteles suele llamarse...",
     "o": [
      "la tiranía",
      "la oligarquía",
@@ -9675,7 +9675,7 @@ const QUIZZES = {
      "la aristocracia"
     ],
     "a": 2,
-    "fb": "Los griegos emparejaban cada forma recta con su degeneración: a la democracia (gobierno de muchos) le corresponde la demagogia."
+    "fb": "Los manuales la llaman demagogia; Aristóteles la llama «democracia»: el gobierno de muchos que busca solo el interés de los pobres."
    },
    {
     "q": "Según la teoría, una ideología es...",
