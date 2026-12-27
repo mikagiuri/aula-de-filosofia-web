@@ -1159,7 +1159,7 @@ const PISTAS = [
    "titulo": "Ya sabes qué es una emoción",
    "parrafos": [
     "Una emoción une cuerpo, vivencia, valoración y tendencia a actuar. James la pone en el cuerpo; los estoicos y Nussbaum, en un juicio. Si contiene un juicio, se puede educar, como pensaba Aristóteles.",
-    "Lo tienes desarrollado en el apartado <a href=\"#teoria/fil-t2/4\">«El cuerpo y la mente»</a> del Tema 2, en «Las emociones: el cuerpo que valora». Para seguir: «¿Somos naturaleza o cultura?»."
+    "Lo tienes desarrollado en el apartado <a href=\"#teoria/fil-t2/el-cuerpo-y-la-mente-somos-cuerpo-alma-o-las-dos-cosas\">«El cuerpo y la mente»</a> del Tema 2, en «Las emociones: el cuerpo que valora». Para seguir: «¿Somos naturaleza o cultura?»."
    ],
    "siguiente": "fil-naturaleza-cultura"
   }
@@ -1457,7 +1457,7 @@ const PISTAS = [
    "parrafos": [
     "La naturaleza nos da capacidades y la cultura las desarrolla: sin trato con otros, como le pasó a Víctor de Aveyron, esas capacidades no llegan a realizarse.",
     "Y como el instinto no nos fija un único modo de vivir, nos vamos haciendo: Pico lo llamó dignidad y Ortega, historia. Para seguir: «¿Somos libres o está todo determinado?».",
-    "Los cinco modelos de convivencia los tienes en el apartado <a href=\"#teoria/fil-t2/3\">«Cultura, identidad y diversidad»</a> del Tema 2."
+    "Los cinco modelos de convivencia los tienes en el apartado <a href=\"#teoria/fil-t2/cultura-identidad-y-diversidad\">«Cultura, identidad y diversidad»</a> del Tema 2."
    ],
    "siguiente": "fil-libertad"
   }
