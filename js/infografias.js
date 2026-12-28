@@ -594,7 +594,7 @@ const INFOGRAFIAS = {
      {
       "emoji": "🚶",
       "t": "Hominización",
-      "p": "El proceso que llevó de los primeros primates al <i>Homo sapiens</i>: la <b>marcha bípeda</b> liberó las manos."
+      "p": "El proceso que llevó hasta el <i>Homo sapiens</i> desde que nuestra rama se separó de la de los chimpancés: la <b>marcha bípeda</b> liberó las manos."
      },
      {
       "emoji": "🧭",

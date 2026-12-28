@@ -327,7 +327,7 @@ Object.assign(ESQUEMAS_FIL["FIL-T2-01"], { v2: {
           "rel": "nos hace humanos: la",
           "t": "Humanización",
           "k": true,
-          "d": "Llegar a ser plenamente humano gracias al fuego, las herramientas, la agricultura y la organización social."
+          "d": "El cambio que trae la cultura: el fuego, las herramientas, la agricultura y la organización social."
         },
         {
           "rel": "se transmite por la",

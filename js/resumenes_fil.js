@@ -405,7 +405,7 @@ const RESUMENES_FIL = [
      },
      {
       "t": "Humanización",
-      "d": "llegar a ser plenamente humanos por la cultura: fuego, herramientas, agricultura y ganadería, organización social; el lenguaje une ambos procesos"
+      "d": "el cambio que trae la cultura: fuego, herramientas, agricultura y ganadería, organización social; el lenguaje une ambos procesos"
      },
      {
       "t": "Ser carencial",
