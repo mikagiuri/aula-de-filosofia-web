@@ -5016,7 +5016,7 @@ const PISTAS = [
      "Para aterrizar: si solo contaran las consecuencias, la cuenta de vidas parecería favorecer la condena. Pero casi todos sentimos que el juez no puede hacerlo. El caso lo planteó H. J. McCloskey en 1957.",
      "La razón está en la estructura de las éticas del deber: sus normas no son <em>metas</em> que haya que lograr cuantas más veces mejor, sino <em>límites</em> a lo que cada uno puede hacer. «No castigues a un inocente» no se cumple más castigando a uno para evitar otros castigos.",
      "De ahí salen tres rasgos. Importa la diferencia entre <em>hacer</em> un daño y <em>no evitarlo</em>. Hay <em>permisos</em> para ocuparse de la propia vida sin tener que maximizar el bien de todos.",
-     "Y algunos admiten un <strong>umbral</strong>: ante una catástrofe, el límite podría ceder. Así, la ética del deber no es ciega a las consecuencias: dice que no lo son todo. En 2.º lo verás desarrollado frente al utilitarismo."
+     "Y algunos admiten un <strong>umbral</strong>: ante una catástrofe, el límite podría ceder. Así, la ética del deber no es ciega a las consecuencias: dice que no lo son todo. En la web de 2.º está desarrollado frente al utilitarismo."
     ],
     "comprobacion": {
      "pregunta": "Para una ética del deber, ¿qué es la norma «no castigues a un inocente»?",

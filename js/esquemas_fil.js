@@ -289,7 +289,7 @@ Object.assign(ESQUEMAS_FIL["FIL-T1-02"], { v2: {
       "a": "Ética"
     }
   ],
-  "idea": "Cada rama nace de una gran pregunta. En el curso: antropología (Tema 2), conocimiento (3), lógica (4), ética (5), política (6) y estética (7)."
+  "idea": "Cada rama nace de una gran pregunta. En esta web: antropología (Tema 2), conocimiento (3), metafísica (M), lógica (4), ética (5), política (6) y estética (7)."
 } });
 Object.assign(ESQUEMAS_FIL["FIL-T2-01"], { v2: {
   "pregunta": "¿Somos fruto de la biología o de la cultura?",
