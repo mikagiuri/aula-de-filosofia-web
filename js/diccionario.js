@@ -998,6 +998,430 @@ const DICCIONARIO = [
  },
  {
   "subject": "fil",
+  "t": "Biología evolutiva",
+  "id": "g-fil-biologia-evolutiva",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ciencia que estudia cómo cambian las especies con el tiempo. Compara fósiles, cuerpos y genes."
+ },
+ {
+  "subject": "fil",
+  "t": "Genética",
+  "id": "g-fil-genetica",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ciencia que estudia la herencia: qué pasa de padres a hijos y cómo influye. Trabaja con el ADN."
+ },
+ {
+  "subject": "fil",
+  "t": "Paleoantropología",
+  "id": "g-fil-paleoantropologia",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Parte de la antropología física que estudia, por sus fósiles, a nuestros antepasados y a las especies extinguidas de nuestra rama."
+ },
+ {
+  "subject": "fil",
+  "t": "Arqueología",
+  "id": "g-fil-arqueologia",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ciencia que estudia cómo vivían los grupos del pasado por los restos que dejaron: herramientas, hogueras, tumbas y poblados."
+ },
+ {
+  "subject": "fil",
+  "t": "Primatología",
+  "id": "g-fil-primatologia",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ciencia que estudia a los primates. Al compararlos con nosotros, ayuda a saber qué compartimos con ellos."
+ },
+ {
+  "subject": "fil",
+  "t": "Psicología",
+  "id": "g-fil-psicologia",
+  "area": "Psicología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ciencia que estudia la mente y la conducta con experimentos, observación y pruebas."
+ },
+ {
+  "subject": "fil",
+  "t": "Lingüística",
+  "id": "g-fil-linguistica",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ciencia que estudia el lenguaje y las lenguas: cómo son, cómo se usan y cómo cambian."
+ },
+ {
+  "subject": "fil",
+  "t": "Fijismo",
+  "id": "g-fil-fijismo",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Idea de que las especies no cambian: siempre han sido como son ahora."
+ },
+ {
+  "subject": "fil",
+  "t": "Creacionismo",
+  "id": "g-fil-creacionismo",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Idea de que Dios creó cada especie por separado, tal como es ahora."
+ },
+ {
+  "subject": "fil",
+  "t": "Transformismo",
+  "id": "g-fil-transformismo",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Teoría de Lamarck: las especies se transforman unas en otras con el tiempo. Explicaba el cambio por el uso del cuerpo y la herencia de lo ganado."
+ },
+ {
+  "subject": "fil",
+  "t": "Fósil",
+  "id": "g-fil-fosil",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Resto o huella de un ser vivo del pasado, conservado en la tierra o en la roca."
+ },
+ {
+  "subject": "fil",
+  "t": "Gen",
+  "id": "g-fil-gen",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Trozo de ADN que se hereda e influye en cómo es y cómo funciona el cuerpo."
+ },
+ {
+  "subject": "fil",
+  "t": "Mutación",
+  "id": "g-fil-mutacion",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Cambio en el ADN. Ocurre al azar y, si pasa a las crías, se hereda."
+ },
+ {
+  "subject": "fil",
+  "t": "Teoría sintética",
+  "id": "g-fil-teoria-sintetica",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Unión de la selección natural de Darwin con la genética, hecha en el siglo XX. Se llama también neodarwinismo."
+ },
+ {
+  "subject": "fil",
+  "t": "Equilibrio puntuado",
+  "id": "g-fil-equilibrio-puntuado",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Teoría que dice que muchas especies pasan largos periodos casi sin cambios y cambian en periodos cortos, si se comparan con la edad de la Tierra."
+ },
+ {
+  "subject": "fil",
+  "t": "Simbiogénesis",
+  "id": "g-fil-simbiogenesis",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Aparición de algo nuevo en la evolución al unirse seres vivos distintos que acaban formando uno solo."
+ },
+ {
+  "subject": "fil",
+  "t": "Antropología física",
+  "id": "g-fil-antropologia-fisica",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ciencia que estudia al ser humano como ser vivo: su cuerpo, su origen y su evolución. Se llama también antropología biológica."
+ },
+ {
+  "subject": "fil",
+  "t": "Primate",
+  "id": "g-fil-primate",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Mamífero del grupo al que pertenecemos, junto con los monos y los simios."
+ },
+ {
+  "subject": "fil",
+  "t": "Homínido",
+  "id": "g-fil-hominido",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Aquí, cada especie de nuestra rama desde que se separó de la de los chimpancés. Hoy muchos científicos la llaman «hominino» y usan «homínido» también para los grandes simios."
+ },
+ {
+  "subject": "fil",
+  "t": "Bipedestación",
+  "id": "g-fil-bipedestacion",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Andar de pie, sobre dos piernas, de manera habitual."
+ },
+ {
+  "subject": "fil",
+  "t": "Pulgar oponible",
+  "id": "g-fil-pulgar-oponible",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Pulgar que se puede poner frente a los otros dedos y sirve para agarrar."
+ },
+ {
+  "subject": "fil",
+  "t": "Encefalización",
+  "id": "g-fil-encefalizacion",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Aumento del tamaño del cerebro en relación con el del cuerpo a lo largo de la evolución."
+ },
+ {
+  "subject": "fil",
+  "t": "Neandertal",
+  "id": "g-fil-neandertal",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ser humano extinguido que vivió en Europa y Asia hasta hace unos 40.000 años y tuvo hijos con nuestra especie. Se suele considerar otra especie."
+ },
+ {
+  "subject": "fil",
+  "t": "Homo sapiens",
+  "id": "g-fil-homo-sapiens",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Nombre científico de nuestra especie. Aparece en África hace unos 300.000 años."
+ },
+ {
+  "subject": "fil",
+  "t": "Capacidad técnica",
+  "id": "g-fil-capacidad-tecnica",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Capacidad de fabricar herramientas, usarlas y mejorarlas."
+ },
+ {
+  "subject": "fil",
+  "t": "Sedentarismo",
+  "id": "g-fil-sedentarismo",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Manera de vivir en un lugar fijo, sin ir de un sitio a otro para encontrar alimento."
+ },
+ {
+  "subject": "fil",
+  "t": "Evolución cultural",
+  "id": "g-fil-evolucion-cultural",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Cambio de la cultura con el tiempo: cada generación recibe lo anterior, lo cambia y lo transmite. No se hereda por los genes: se aprende."
+ },
+ {
+  "subject": "fil",
+  "t": "Capacidad simbólica",
+  "id": "g-fil-capacidad-simbolica",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Capacidad de usar una cosa en lugar de otra y de entender lo que significa."
+ },
+ {
+  "subject": "fil",
+  "t": "Símbolo",
+  "id": "g-fil-simbolo",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Cosa, gesto, imagen o palabra que representa otra para un grupo de personas."
+ },
+ {
+  "subject": "fil",
+  "t": "Lenguaje articulado",
+  "id": "g-fil-lenguaje-articulado",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Lenguaje humano: une unidades sin significado para formar palabras, y palabras para formar frases sin límite."
+ },
+ {
+  "subject": "fil",
+  "t": "Mundo abierto",
+  "id": "g-fil-mundo-abierto",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Idea de Scheler que recoge Gehlen: el ser humano no está atado a un ambiente por su instinto y tiene que decidir cómo vivir."
+ },
+ {
+  "subject": "fil",
+  "t": "Antropología cultural",
+  "id": "g-fil-antropologia-cultural",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ciencia que estudia las culturas: cómo viven, piensan y se organizan las sociedades. Trabaja conviviendo con ellas."
+ },
+ {
+  "subject": "fil",
+  "t": "Institución",
+  "id": "g-fil-institucion",
+  "area": "Sociedad",
+  "tema": "Filosofía · Tema 2",
+  "def": "Forma estable de organizar una parte de la vida en común, con sus normas y sus papeles."
+ },
+ {
+  "subject": "fil",
+  "t": "Agente de socialización",
+  "id": "g-fil-agente-de-socializacion",
+  "area": "Sociedad",
+  "tema": "Filosofía · Tema 2",
+  "def": "Persona, grupo o medio que nos enseña a vivir en sociedad."
+ },
+ {
+  "subject": "fil",
+  "t": "Estatus",
+  "id": "g-fil-estatus",
+  "area": "Sociedad",
+  "tema": "Filosofía · Tema 2",
+  "def": "Lugar que una persona ocupa en un grupo o en la sociedad."
+ },
+ {
+  "subject": "fil",
+  "t": "Rol",
+  "id": "g-fil-rol",
+  "area": "Sociedad",
+  "tema": "Filosofía · Tema 2",
+  "def": "Conducta que los demás esperan de una persona por el lugar que ocupa en un grupo."
+ },
+ {
+  "subject": "fil",
+  "t": "Personalidad",
+  "id": "g-fil-personalidad",
+  "area": "Psicología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Manera de sentir, pensar y actuar propia de cada persona y bastante estable en el tiempo."
+ },
+ {
+  "subject": "fil",
+  "t": "Sexo",
+  "id": "g-fil-sexo",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Conjunto de rasgos biológicos relacionados con la reproducción: cromosomas, hormonas y órganos."
+ },
+ {
+  "subject": "fil",
+  "t": "Género",
+  "id": "g-fil-genero",
+  "area": "Sociedad",
+  "tema": "Filosofía · Tema 2",
+  "def": "Papeles, normas y conductas que cada sociedad une a ser hombre o mujer. Cambian según la sociedad y la época."
+ },
+ {
+  "subject": "fil",
+  "t": "Universal cultural",
+  "id": "g-fil-universal-cultural",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Rasgo que aparece en todas las sociedades conocidas, aunque cada una lo viva a su manera."
+ },
+ {
+  "subject": "fil",
+  "t": "Racismo",
+  "id": "g-fil-racismo",
+  "area": "Sociedad",
+  "tema": "Filosofía · Tema 2",
+  "def": "Trato o idea que pone a unas personas por debajo de otras por la raza que se les atribuye."
+ },
+ {
+  "subject": "fil",
+  "t": "Etnia",
+  "id": "g-fil-etnia",
+  "area": "Sociedad",
+  "tema": "Filosofía · Tema 2",
+  "def": "Grupo de personas que comparte cultura, historia o lengua y se reconoce como grupo. No es una raza."
+ },
+ {
+  "subject": "fil",
+  "t": "Innato",
+  "id": "g-fil-innato",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Lo que se tiene por herencia biológica, sin haberlo aprendido. Puede aparecer al nacer o más tarde. Lo contrario es lo adquirido: lo aprendido o debido al ambiente."
+ },
+ {
+  "subject": "fil",
+  "t": "Etología",
+  "id": "g-fil-etologia",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Ciencia que estudia la conducta de los animales, también la humana, y su evolución. Trabaja sobre todo observando."
+ },
+ {
+  "subject": "fil",
+  "t": "Sociobiología",
+  "id": "g-fil-sociobiologia",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Parte de la biología que explica la conducta social de los animales por la evolución y los genes. Aplicarla a los seres humanos es muy discutido."
+ },
+ {
+  "subject": "fil",
+  "t": "Conductismo",
+  "id": "g-fil-conductismo",
+  "area": "Psicología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Corriente de la psicología que estudia solo la conducta que se ve y la explica por el aprendizaje."
+ },
+ {
+  "subject": "fil",
+  "t": "Determinismo biológico",
+  "id": "g-fil-determinismo-biologico",
+  "area": "Antropología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Idea de que los genes, o la biología, deciden por sí solos cómo somos y cómo actuamos."
+ },
+ {
+  "subject": "fil",
+  "t": "Darwinismo social",
+  "id": "g-fil-darwinismo-social",
+  "area": "Sociedad",
+  "tema": "Filosofía · Tema 2",
+  "def": "Uso de la selección natural para justificar que unas personas o grupos dominen a otros. No es una teoría de Darwin ni de la biología."
+ },
+ {
+  "subject": "fil",
+  "t": "Neurociencia",
+  "id": "g-fil-neurociencia",
+  "area": "Ciencia",
+  "tema": "Filosofía · Tema 2",
+  "def": "Conjunto de ciencias que estudian el cerebro y el resto del sistema nervioso con imágenes, registros de su actividad y estudio de lesiones."
+ },
+ {
+  "subject": "fil",
+  "t": "Emoción",
+  "id": "g-fil-emocion",
+  "area": "Psicología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Para muchos psicólogos, respuesta rápida del cuerpo y de la mente ante algo que nos importa."
+ },
+ {
+  "subject": "fil",
+  "t": "Sentimiento",
+  "id": "g-fil-sentimiento",
+  "area": "Psicología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Para muchos psicólogos, estado que suele durar más que una emoción y del que nos damos cuenta."
+ },
+ {
+  "subject": "fil",
+  "t": "Motivación",
+  "id": "g-fil-motivacion",
+  "area": "Psicología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Lo que nos mueve a actuar para conseguir una meta."
+ },
+ {
+  "subject": "fil",
+  "t": "Volición",
+  "id": "g-fil-volicion",
+  "area": "Psicología",
+  "tema": "Filosofía · Tema 2",
+  "def": "Acto de elegir una meta y mantener el esfuerzo para alcanzarla."
+ },
+ {
+  "subject": "fil",
   "t": "Conocimiento",
   "id": "g-fil-conocimiento",
   "et": "Del latín *cognoscere*, «llegar a saber», emparentado con el griego γνῶσις (*gnôsis*), «conocimiento».",
@@ -1278,7 +1702,10 @@ const DICCIONARIO = [
   "id": "g-fil-falacia-naturalista",
   "area": "Ética",
   "tema": "Filosofía · Tema 5",
-  "def": "El error de derivar lo que debe ser de lo que es (ser/deber ser): que algo ocurra no implica que sea bueno."
+  "def": "El error de derivar lo que debe ser de lo que es (ser/deber ser): que algo ocurra no implica que sea bueno.",
+  "tambien": [
+   2
+  ]
  },
  {
   "subject": "fil",
@@ -1993,6 +2420,9 @@ const DICCIONARIO = [
   "biografia": [
    "hobbes",
    "hume"
+  ],
+  "tambien": [
+   2
   ]
  },
  {
