@@ -21,8 +21,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-presocraticos"
-  ]
+   "fil-t1",
+   "fil-t3",
+   "fil-t7",
+   "fil-presocraticos",
+   "fil-t1-exponer-mito-logos"
+  ],
+  "primeros": []
  },
  "hesiodo": {
   "name": "Hesíodo",
@@ -45,7 +50,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-presocraticos"
+   "fil-t1",
+   "fil-t3",
+   "fil-presocraticos",
+   "fil-t1-exponer-mito-logos"
   ]
  },
  "solon": {
@@ -69,6 +77,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1"
+  ],
+  "primeros": [
+   "fil-t1"
   ]
  },
  "tales": {
@@ -90,8 +101,15 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-utilidad",
+   "fil-t3",
    "fil-metafisica",
    "fil-presocraticos",
+   "fil-t1-exponer-mito-logos",
+   "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t1",
    "fil-grandes-preguntas"
   ]
  },
@@ -113,8 +131,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-presocraticos"
-  ]
+   "fil-t1",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-presocraticos",
+   "fil-t1-exponer-mito-logos"
+  ],
+  "primeros": []
  },
  "anaximenes": {
   "name": "Anaxímenes",
@@ -132,7 +155,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-metafisica",
-   "fil-presocraticos"
+   "fil-presocraticos",
+   "fil-t1-exponer-mito-logos"
   ]
  },
  "pitagoras": {
@@ -154,8 +178,10 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t3",
    "fil-presocraticos"
-  ]
+  ],
+  "primeros": []
  },
  "jenofanes": {
   "name": "Jenófanes de Colofón",
@@ -179,6 +205,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-presocraticos",
+   "fil-grandes-preguntas"
+  ],
+  "primeros": [
    "fil-grandes-preguntas"
   ]
  },
@@ -248,8 +277,14 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
+   "fil-t3",
    "fil-metafisica",
    "fil-presocraticos",
+   "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-metafisica",
    "fil-grandes-preguntas"
   ]
  },
@@ -273,8 +308,14 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t3",
    "fil-metafisica",
    "fil-presocraticos",
+   "fil-grandes-preguntas",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-metafisica",
    "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
   ]
@@ -324,6 +365,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-metafisica",
+   "fil-t5",
    "fil-presocraticos"
   ]
  },
@@ -367,7 +409,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-t5",
+   "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t2-ampliacion",
    "fil-t3",
    "fil-grandes-preguntas"
   ]
@@ -393,9 +441,7 @@ const BIOGRAFIAS = {
   "subjects": [
    "fil"
   ],
-  "temas": [
-   "fil-t4"
-  ]
+  "temas": []
  },
  "leucipo": {
   "name": "Leucipo",
@@ -416,7 +462,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-presocraticos"
-  ]
+  ],
+  "primeros": []
  },
  "policleto": {
   "name": "Policleto",
@@ -439,6 +486,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t7",
+   "fil-grandes-preguntas"
+  ],
+  "primeros": [
    "fil-t7",
    "fil-grandes-preguntas"
   ]
@@ -487,15 +538,28 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t3",
-   "fil-metafisica",
    "fil-t4",
    "fil-t5",
    "fil-t7",
    "fil-presocraticos",
    "fil-helenismo",
+   "fil-t3-exponer-platon",
+   "fil-spinoza-sistema",
    "fil-grandes-preguntas",
+   "fil-discriminacion",
    "fil-comunidades-perseguidos",
+   "fil-montaigne-ensayos",
+   "fil-conciencia-espejo"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t4",
+   "fil-t5",
+   "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
   ]
  },
@@ -538,11 +602,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
    "fil-metafisica",
    "fil-presocraticos",
+   "fil-helenismo",
    "fil-grandes-preguntas"
-  ]
+  ],
+  "primeros": []
  },
  "hipias": {
   "name": "Hipias de Élide",
@@ -652,6 +718,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -660,8 +727,25 @@ const BIOGRAFIAS = {
    "fil-t7",
    "fil-presocraticos",
    "fil-helenismo",
+   "fil-t5-explicar-nietzsche",
+   "fil-t3-exponer-platon",
+   "fil-t2-comparar-platon-aristoteles",
    "fil-grandes-preguntas",
    "fil-comunidades-perseguidos",
+   "fil-montaigne-ensayos",
+   "fil-conciencia-espejo"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
+   "fil-t4",
+   "fil-t5",
+   "fil-t6",
+   "fil-t7",
+   "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
   ]
  },
@@ -683,9 +767,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t1",
    "fil-utilidad",
-   "fil-presocraticos",
+   "fil-t5",
+   "fil-t6",
    "fil-helenismo"
   ]
  },
@@ -733,8 +817,10 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-utilidad",
    "fil-t2",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -743,8 +829,24 @@ const BIOGRAFIAS = {
    "fil-t7",
    "fil-presocraticos",
    "fil-helenismo",
+   "fil-t1-resumir-aristoteles",
+   "fil-t5-exponer-kant",
+   "fil-t2-comparar-platon-aristoteles",
    "fil-grandes-preguntas",
    "fil-comunidades-perseguidos",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
+   "fil-t4",
+   "fil-t5",
+   "fil-t6",
+   "fil-t7",
+   "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
   ]
  },
@@ -768,7 +870,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-helenismo"
-  ]
+  ],
+  "primeros": []
  },
  "crates": {
   "name": "Crates de Tebas",
@@ -807,6 +910,10 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t3",
+   "fil-helenismo",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
    "fil-montaigne-ensayos"
   ]
  },
@@ -832,12 +939,22 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
+   "fil-t2-ampliacion",
+   "fil-t3",
    "fil-metafisica",
    "fil-t5",
    "fil-presocraticos",
    "fil-helenismo",
+   "fil-t5-minimos-maximos",
    "fil-grandes-preguntas",
    "fil-comunidades-perseguidos",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t5",
+   "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
   ]
  },
@@ -859,6 +976,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t5",
    "fil-helenismo"
   ]
  },
@@ -879,7 +997,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-helenismo"
+   "fil-helenismo",
+   "fil-estoicos-libertad"
   ]
  },
  "timon": {
@@ -899,7 +1018,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t3"
+   "fil-t3",
+   "fil-helenismo"
   ]
  },
  "crisipo": {
@@ -919,8 +1039,10 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-metafisica",
    "fil-t5",
-   "fil-helenismo"
-  ]
+   "fil-helenismo",
+   "fil-estoicos-libertad"
+  ],
+  "primeros": []
  },
  "carneades": {
   "name": "Carnéades de Cirene",
@@ -963,7 +1085,17 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t1"
+   "fil-t1",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
+   "fil-t4",
+   "fil-t5",
+   "fil-helenismo"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t4"
   ]
  },
  "seneca": {
@@ -989,8 +1121,17 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-utilidad",
    "fil-t2",
+   "fil-t3",
+   "fil-t5",
    "fil-helenismo",
+   "fil-estoicismo-hoy",
+   "fil-estoicos-libertad",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t2",
    "fil-montaigne-ensayos"
   ]
  },
@@ -1018,6 +1159,11 @@ const BIOGRAFIAS = {
    "fil-t1",
    "fil-utilidad",
    "fil-t2",
+   "fil-t5",
+   "fil-estoicismo-hoy",
+   "fil-estoicos-libertad"
+  ],
+  "primeros": [
    "fil-t5"
   ]
  },
@@ -1045,7 +1191,12 @@ const BIOGRAFIAS = {
    "fil-utilidad",
    "fil-t2",
    "fil-t5",
-   "fil-helenismo"
+   "fil-helenismo",
+   "fil-estoicismo-hoy",
+   "fil-estoicos-libertad"
+  ],
+  "primeros": [
+   "fil-t5"
   ]
  },
  "tertuliano": {
@@ -1069,7 +1220,8 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-metafisica"
-  ]
+  ],
+  "primeros": []
  },
  "plotino": {
   "name": "Plotino",
@@ -1092,7 +1244,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t7"
-  ]
+  ],
+  "primeros": []
  },
  "agustin": {
   "name": "Agustín de Hipona",
@@ -1144,8 +1297,19 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
    "fil-metafisica",
    "fil-t6",
+   "fil-t7",
+   "fil-grandes-preguntas",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t2",
+   "fil-t3",
+   "fil-metafisica",
    "fil-t7",
    "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
@@ -1196,8 +1360,12 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-metafisica",
    "fil-comunidades-perseguidos"
+  ],
+  "primeros": [
+   "fil-t2-ampliacion"
   ]
  },
  "avicena": {
@@ -1222,7 +1390,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-metafisica"
-  ]
+  ],
+  "primeros": []
  },
  "anselmo": {
   "name": "Anselmo de Canterbury",
@@ -1246,9 +1415,11 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-metafisica",
    "fil-grandes-preguntas"
-  ]
+  ],
+  "primeros": []
  },
  "abelardo": {
   "name": "Pedro Abelardo",
@@ -1274,6 +1445,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-metafisica",
+   "fil-t4"
+  ],
+  "primeros": [
    "fil-t4"
   ]
  },
@@ -1318,7 +1492,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-grandes-preguntas"
-  ]
+  ],
+  "primeros": []
  },
  "averroes": {
   "name": "Averroes",
@@ -1346,6 +1521,9 @@ const BIOGRAFIAS = {
    "fil-grandes-preguntas",
    "fil-comunidades-perseguidos",
    "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-montaigne-ensayos"
   ]
  },
  "maimonides": {
@@ -1366,8 +1544,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-grandes-preguntas"
-  ]
+  ],
+  "primeros": []
  },
  "roger_bacon": {
   "name": "Roger Bacon",
@@ -1427,7 +1607,18 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t3",
    "fil-metafisica",
+   "fil-t5",
+   "fil-t6",
+   "fil-t7",
+   "fil-grandes-preguntas",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-metafisica",
+   "fil-t5",
    "fil-t7",
    "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
@@ -1453,6 +1644,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t4"
+  ],
+  "primeros": [
+   "fil-t4"
   ]
  },
  "duns_escoto": {
@@ -1474,7 +1668,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-metafisica"
-  ]
+  ],
+  "primeros": []
  },
  "ockham": {
   "name": "Guillermo de Ockham",
@@ -1510,10 +1705,12 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t3",
+   "fil-metafisica",
    "fil-t4",
    "fil-t5",
    "fil-grandes-preguntas"
-  ]
+  ],
+  "primeros": []
  },
  "pizan": {
   "name": "Christine de Pizan",
@@ -1560,7 +1757,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t3"
-  ]
+  ],
+  "primeros": []
  },
  "pico": {
   "name": "Giovanni Pico della Mirandola",
@@ -1581,7 +1779,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2"
-  ]
+  ],
+  "primeros": []
  },
  "erasmo": {
   "name": "Erasmo de Róterdam",
@@ -1607,7 +1806,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-grandes-preguntas"
-  ]
+  ],
+  "primeros": []
  },
  "maquiavelo": {
   "name": "Nicolás Maquiavelo",
@@ -1633,6 +1833,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t6"
+  ],
+  "primeros": [
+   "fil-t6"
   ]
  },
  "copernico": {
@@ -1656,7 +1859,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t3"
-  ]
+  ],
+  "primeros": []
  },
  "tomas_moro": {
   "name": "Tomás Moro",
@@ -1679,7 +1883,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t6"
-  ]
+  ],
+  "primeros": []
  },
  "lutero": {
   "name": "Martín Lutero",
@@ -1706,7 +1911,37 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t2",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t2"
   ]
+ },
+ "las_casas": {
+  "name": "Bartolomé de las Casas",
+  "dates": "c. 1484 – 1566",
+  "born": 1484,
+  "died": 1566,
+  "place": "Sevilla",
+  "role": "fraile dominico, defensor de los indígenas americanos",
+  "idea": "Los indígenas de América son seres humanos libres y racionales, con los mismos derechos que cualquiera; conquistarlos y esclavizarlos por la fuerza es una injusticia.",
+  "bio": "<p>Bartolomé de las Casas nació en Sevilla hacia 1484 y pasó de joven a las Indias recién descubiertas, donde al principio fue <strong>encomendero</strong>, es decir, dueño del trabajo forzado de un grupo de indígenas. Hacia 1514, tras leer y meditar sobre la injusticia de ese sistema, renunció a su encomienda y dedicó el resto de su larga vida a defender a los indígenas. Se hizo fraile dominico, llegó a obispo de Chiapas y cruzó muchas veces el Atlántico para pedir leyes que protegieran a los nativos. Se le conoce como el <strong>«Protector de los indios»</strong>.</p>\n<p>Su libro más famoso, la <em>Brevísima relación de la destrucción de las Indias</em>, describe con crudeza los abusos de los conquistadores para conmover al rey y forzar un cambio de política. Las Casas influyó en las <strong>Leyes Nuevas</strong> de 1542, que intentaron limitar las encomiendas. Su obra tuvo dos efectos opuestos: sirvió para denunciar la injusticia, pero también fue usada por los países rivales de España para crear la <strong>«leyenda negra»</strong>, una imagen exageradamente cruel de todo lo español. Si su defensa de los indígenas fue un primer gran grito a favor de los derechos humanos, o si su relato exageró las cifras y los hechos, es algo que los historiadores discuten todavía, con argumentos en los dos sentidos.</p>",
+  "obras": [
+   "Brevísima relación de la destrucción de las Indias (1552)",
+   "Historia de las Indias",
+   "Apología (defensa leída en la controversia de Valladolid, 1550)"
+  ],
+  "anecdota": "<p>Las Casas no empezó siendo un defensor de los indígenas: al principio él mismo fue encomendero y se beneficiaba de su trabajo. El giro, según cuenta en su <em>Historia de las Indias</em>, llegó cuando se preparaba para predicar y se detuvo en un pasaje de la Biblia que condenaba quitar el pan al pobre y pagar mal al jornalero. Reflexionando sobre aquello, concluyó que todo lo que se hacía con los indígenas era injusto, renunció a los suyos y cambió de vida. Es un caso interesante para pensar: quien más tarde denunció un sistema había formado parte de él, lo que no anula su crítica, pero obliga a leerla sabiendo de dónde venía.</p>",
+  "fuente": "Bartolomé de las Casas, Historia de las Indias (relato de su propia conversión, hacia 1514)",
+  "tradicion": false,
+  "block": "ren",
+  "subjects": [
+   "fil"
+  ],
+  "temas": [
+   "fil-t2-ampliacion",
+   "fil-t5"
+  ],
+  "primeros": []
  },
  "sepulveda": {
   "name": "Juan Ginés de Sepúlveda",
@@ -1730,7 +1965,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2-ampliacion"
   ]
  },
  "calvino": {
@@ -1753,8 +1988,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-metafisica",
    "fil-comunidades-perseguidos"
-  ]
+  ],
+  "primeros": []
  },
  "servet": {
   "name": "Miguel Servet",
@@ -1778,7 +2015,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-comunidades-perseguidos"
-  ]
+  ],
+  "primeros": []
  },
  "montaigne": {
   "name": "Michel de Montaigne",
@@ -1801,6 +2039,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t5",
+   "fil-t7",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t5",
+   "fil-t7",
    "fil-montaigne-ensayos"
   ]
  },
@@ -1824,7 +2069,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-comunidades-perseguidos"
-  ]
+  ],
+  "primeros": []
  },
  "francis_bacon": {
   "name": "Francis Bacon",
@@ -1848,7 +2094,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t3"
+   "fil-t3",
+   "fil-metafisica",
+   "fil-t4",
+   "fil-t6"
+  ],
+  "primeros": [
+   "fil-t4"
   ]
  },
  "galileo": {
@@ -1873,8 +2125,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t3",
    "fil-comunidades-perseguidos"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t3"
   ]
  },
  "campanella": {
@@ -1899,7 +2156,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t6"
-  ]
+  ],
+  "primeros": []
  },
  "kepler": {
   "name": "Johannes Kepler",
@@ -1924,7 +2182,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t3"
-  ]
+  ],
+  "primeros": []
  },
  "harvey": {
   "name": "William Harvey",
@@ -1945,9 +2204,8 @@ const BIOGRAFIAS = {
   "subjects": [
    "fil"
   ],
-  "temas": [
-   "fil-marxismos"
-  ]
+  "temas": [],
+  "primeros": []
  },
  "hobbes": {
   "name": "Thomas Hobbes",
@@ -1972,7 +2230,14 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-metafisica",
+   "fil-t5",
+   "fil-t6",
+   "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t2-ampliacion",
    "fil-metafisica",
    "fil-t6",
    "fil-grandes-preguntas"
@@ -2050,9 +2315,22 @@ const BIOGRAFIAS = {
    "fil-t1",
    "fil-t2",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
    "fil-t3",
    "fil-metafisica",
+   "fil-t3-resumir-descartes",
+   "fil-t3-comparar-descartes-hume",
    "fil-spinoza-sistema",
+   "fil-grandes-preguntas",
+   "fil-montaigne-ensayos",
+   "fil-conciencia-espejo"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
    "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
   ]
@@ -2077,6 +2355,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
+   "fil-t2-ampliacion",
    "fil-metafisica",
    "fil-grandes-preguntas"
   ]
@@ -2103,6 +2383,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
    "fil-metafisica",
    "fil-montaigne-ensayos"
   ]
@@ -2135,13 +2422,25 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t2",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
    "fil-t3",
    "fil-metafisica",
+   "fil-t5",
+   "fil-t6",
    "fil-spinoza-sistema",
    "fil-grandes-preguntas",
    "fil-comunidades-perseguidos",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-metafisica",
+   "fil-t5",
+   "fil-t6",
    "fil-montaigne-ensayos"
   ]
  },
@@ -2168,10 +2467,15 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
-   "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t3",
    "fil-t6",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-t6"
   ]
  },
  "malebranche": {
@@ -2193,8 +2497,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t3"
-  ]
+   "fil-t3",
+   "fil-metafisica"
+  ],
+  "primeros": []
  },
  "newton": {
   "name": "Isaac Newton",
@@ -2221,6 +2527,9 @@ const BIOGRAFIAS = {
    "fil-t3",
    "fil-metafisica",
    "fil-marxismos"
+  ],
+  "primeros": [
+   "fil-t3"
   ]
  },
  "leibniz": {
@@ -2246,7 +2555,12 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t3",
+   "fil-metafisica",
+   "fil-t4"
+  ],
+  "primeros": [
    "fil-metafisica",
    "fil-t4"
   ]
@@ -2273,10 +2587,12 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t3",
    "fil-metafisica",
    "fil-grandes-preguntas"
-  ]
+  ],
+  "primeros": []
  },
  "montesquieu": {
   "name": "Montesquieu",
@@ -2296,6 +2612,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t6"
+  ],
+  "primeros": [
    "fil-t6"
   ]
  },
@@ -2321,7 +2640,12 @@ const BIOGRAFIAS = {
   "subjects": [
    "fil"
   ],
-  "temas": []
+  "temas": [
+   "fil-t1",
+   "fil-metafisica",
+   "fil-t6"
+  ],
+  "primeros": []
  },
  "euler": {
   "name": "Leonhard Euler",
@@ -2342,6 +2666,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t4"
+  ],
+  "primeros": [
    "fil-t4"
   ]
  },
@@ -2366,7 +2693,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2-ampliacion"
   ]
  },
  "hume": {
@@ -2402,11 +2729,26 @@ const BIOGRAFIAS = {
    "fil-t1",
    "fil-t2",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
    "fil-t5",
    "fil-t6",
+   "fil-t7",
+   "fil-t3-comparar-descartes-hume",
+   "fil-grandes-preguntas",
+   "fil-montaigne-ensayos",
+   "fil-conciencia-espejo"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
+   "fil-t4",
+   "fil-t5",
    "fil-t7",
    "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
@@ -2434,6 +2776,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
+   "fil-t6",
+   "fil-grandes-preguntas",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t2-ampliacion",
    "fil-t6",
    "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
@@ -2463,7 +2812,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t6"
-  ]
+  ],
+  "primeros": []
  },
  "baumgarten": {
   "name": "Alexander Baumgarten",
@@ -2484,6 +2834,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
+   "fil-metafisica",
    "fil-t7"
   ]
  },
@@ -2509,7 +2861,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t3"
-  ]
+  ],
+  "primeros": []
  },
  "holbach": {
   "name": "Barón d'Holbach",
@@ -2529,9 +2882,11 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-metafisica",
    "fil-grandes-preguntas"
-  ]
+  ],
+  "primeros": []
  },
  "smith": {
   "name": "Adam Smith",
@@ -2555,6 +2910,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t5",
+   "fil-t6"
+  ],
+  "primeros": [
    "fil-t6"
   ]
  },
@@ -2585,10 +2943,29 @@ const BIOGRAFIAS = {
    "fil-t1",
    "fil-t2",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
    "fil-t3",
    "fil-metafisica",
    "fil-t5",
    "fil-t6",
+   "fil-t7",
+   "fil-t5-resumir-kant",
+   "fil-t3-explicar-kant",
+   "fil-t5-exponer-kant",
+   "fil-t3-comparar-descartes-hume",
+   "fil-t5-comparar-kant-mill",
+   "fil-spinoza-sistema",
+   "fil-grandes-preguntas",
+   "fil-discriminacion",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
+   "fil-t5",
    "fil-t7",
    "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
@@ -2618,6 +2995,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t7"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "hamann": {
@@ -2644,7 +3024,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t3"
-  ]
+  ],
+  "primeros": []
  },
  "jefferson": {
   "name": "Thomas Jefferson",
@@ -2694,9 +3075,11 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
    "fil-metafisica",
    "fil-t4"
-  ]
+  ],
+  "primeros": []
  },
  "condorcet": {
   "name": "Nicolas de Condorcet",
@@ -2722,8 +3105,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t6",
    "fil-comunidades-perseguidos"
-  ]
+  ],
+  "primeros": []
  },
  "lamarck": {
   "name": "Jean-Baptiste Lamarck",
@@ -2746,8 +3131,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
-   "fil-t2-ciencias"
+   "fil-t2-ciencias",
+   "fil-t2-ampliacion"
   ]
  },
  "herder": {
@@ -2773,9 +3158,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t6"
-  ]
+  ],
+  "primeros": []
  },
  "bentham": {
   "name": "Jeremy Bentham",
@@ -2802,6 +3188,9 @@ const BIOGRAFIAS = {
    "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t5"
   ]
  },
  "gouges": {
@@ -2826,7 +3215,11 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t6",
    "fil-t1-filosofia-mujer",
-   "fil-grandes-preguntas"
+   "fil-grandes-preguntas",
+   "fil-flora-tristan"
+  ],
+  "primeros": [
+   "fil-t6"
   ]
  },
  "wollstonecraft": {
@@ -2854,7 +3247,8 @@ const BIOGRAFIAS = {
    "fil-t6",
    "fil-t1-filosofia-mujer",
    "fil-grandes-preguntas"
-  ]
+  ],
+  "primeros": []
  },
  "schiller": {
   "name": "Friedrich Schiller",
@@ -2879,6 +3273,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t5",
+   "fil-t7"
+  ],
+  "primeros": [
    "fil-t7"
   ]
  },
@@ -2905,8 +3303,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t6"
-  ]
+   "fil-t6",
+   "fil-flora-tristan"
+  ],
+  "primeros": []
  },
  "fichte": {
   "name": "Johann Gottlieb Fichte",
@@ -2932,7 +3332,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t3"
-  ]
+  ],
+  "primeros": []
  },
  "schleiermacher": {
   "name": "Friedrich Schleiermacher",
@@ -2984,9 +3385,17 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t3",
+   "fil-metafisica",
+   "fil-t5",
    "fil-t6",
    "fil-t7",
    "fil-grandes-preguntas",
+   "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t3",
+   "fil-t7",
    "fil-montaigne-ensayos"
   ]
  },
@@ -3013,8 +3422,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t6"
-  ]
+   "fil-t6",
+   "fil-flora-tristan"
+  ],
+  "primeros": []
  },
  "fourier": {
   "name": "Charles Fourier",
@@ -3039,8 +3450,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t6"
-  ]
+   "fil-t6",
+   "fil-flora-tristan"
+  ],
+  "primeros": []
  },
  "thompson": {
   "name": "William Thompson",
@@ -3063,9 +3476,7 @@ const BIOGRAFIAS = {
   "subjects": [
    "fil"
   ],
-  "temas": [
-   "fil-marxismos"
-  ]
+  "temas": []
  },
  "schelling": {
   "name": "Friedrich Wilhelm Joseph Schelling",
@@ -3090,7 +3501,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t3"
-  ]
+  ],
+  "primeros": []
  },
  "schopenhauer": {
   "name": "Arthur Schopenhauer",
@@ -3114,9 +3526,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t5"
-  ]
+  ],
+  "primeros": []
  },
  "comte": {
   "name": "Auguste Comte",
@@ -3140,6 +3553,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
+   "fil-t3"
+  ],
+  "primeros": [
    "fil-t2",
    "fil-t3"
   ]
@@ -3166,8 +3583,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t6"
+  ],
+  "primeros": [
+   "fil-t2"
   ]
  },
  "mill": {
@@ -3193,9 +3615,16 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-metafisica",
    "fil-t5",
    "fil-t6",
+   "fil-t5-comparar-kant-mill",
+   "fil-grandes-preguntas",
    "fil-comunidades-perseguidos"
+  ],
+  "primeros": [
+   "fil-t5",
+   "fil-t6"
   ]
  },
  "de_morgan": {
@@ -3217,6 +3646,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t4"
+  ],
+  "primeros": [
    "fil-t4"
   ]
  },
@@ -3242,10 +3674,17 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t2",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
    "fil-metafisica",
-   "fil-t4"
+   "fil-t4",
+   "fil-t5"
+  ],
+  "primeros": [
+   "fil-t2",
+   "fil-t2-ampliacion"
   ]
  },
  "kierkegaard": {
@@ -3271,8 +3710,11 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
+   "fil-t2-ampliacion",
    "fil-metafisica"
-  ]
+  ],
+  "primeros": []
  },
  "boole": {
   "name": "George Boole",
@@ -3295,6 +3737,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t4"
+  ],
+  "primeros": [
    "fil-t4"
   ]
  },
@@ -3324,10 +3769,19 @@ const BIOGRAFIAS = {
    "fil-t1",
    "fil-t2",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
    "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas",
-   "fil-marxismos"
+   "fil-marxismos",
+   "fil-flora-tristan"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t2",
+   "fil-t6"
   ]
  },
  "mendel": {
@@ -3350,8 +3804,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
    "fil-marxismos"
   ]
  },
@@ -3377,7 +3831,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2-ampliacion"
   ]
  },
  "tylor": {
@@ -3401,8 +3855,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
-   "fil-t2-ciencias"
+   "fil-t2-ciencias",
+   "fil-t2-ampliacion",
+   "fil-metafisica"
   ]
  },
  "venn": {
@@ -3428,6 +3883,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t4"
+  ],
+  "primeros": [
+   "fil-t4"
   ]
  },
  "kropotkin": {
@@ -3452,7 +3910,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t6"
+  ],
+  "primeros": [
    "fil-t6"
   ]
  },
@@ -3479,7 +3940,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t3"
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
+   "fil-spinoza-sistema"
   ]
  },
  "nietzsche": {
@@ -3507,9 +3971,21 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
    "fil-t5",
+   "fil-t7",
+   "fil-t5-explicar-nietzsche",
    "fil-grandes-preguntas",
    "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-t5",
+   "fil-t7"
   ]
  },
  "frege": {
@@ -3535,6 +4011,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t4"
+  ],
+  "primeros": [
    "fil-t4"
   ]
  },
@@ -3562,7 +4041,13 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
    "fil-t5"
+  ],
+  "primeros": [
+   "fil-t2"
   ]
  },
  "zetkin": {
@@ -3614,7 +4099,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
-   "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t3"
   ]
  },
@@ -3665,6 +4150,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-metafisica",
    "fil-t4"
   ]
  },
@@ -3717,8 +4203,16 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
+   "fil-t5",
    "fil-t6",
    "fil-marxismos"
+  ],
+  "primeros": [
+   "fil-t5",
+   "fil-t6"
   ]
  },
  "curie": {
@@ -3770,7 +4264,8 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t6",
    "fil-marxismos"
-  ]
+  ],
+  "primeros": []
  },
  "russell": {
   "name": "Bertrand Russell",
@@ -3794,7 +4289,18 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
+   "fil-utilidad",
    "fil-t3",
+   "fil-metafisica",
+   "fil-t4",
+   "fil-t5",
+   "fil-spinoza-sistema"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t3",
+   "fil-metafisica",
    "fil-t4"
   ]
  },
@@ -3846,7 +4352,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t5"
+  ],
+  "primeros": [
    "fil-t5"
   ]
  },
@@ -3870,7 +4379,11 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
    "fil-t3"
+  ],
+  "primeros": [
+   "fil-t2-ampliacion"
   ]
  },
  "einstein": {
@@ -3894,9 +4407,11 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t3",
    "fil-metafisica"
-  ]
+  ],
+  "primeros": []
  },
  "maeztu": {
   "name": "María de Maeztu",
@@ -3915,9 +4430,7 @@ const BIOGRAFIAS = {
   "subjects": [
    "fil"
   ],
-  "temas": [
-   "fil-t6"
-  ]
+  "temas": []
  },
  "schlick": {
   "name": "Moritz Schlick",
@@ -3962,9 +4475,17 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-utilidad",
+   "fil-t2-ampliacion",
    "fil-t3",
+   "fil-metafisica",
+   "fil-t5",
    "fil-t6"
+  ],
+  "primeros": [
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica"
   ]
  },
  "jaspers": {
@@ -3991,7 +4512,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
-   "fil-t2"
+   "fil-t2-ampliacion"
   ]
  },
  "sapir": {
@@ -4014,7 +4535,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-t4"
+  ],
+  "primeros": [
    "fil-t4"
   ]
  },
@@ -4041,8 +4565,12 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t7",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "wittgenstein": {
@@ -4067,7 +4595,11 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t5",
    "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t1"
   ]
  },
  "heidegger": {
@@ -4093,6 +4625,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
+   "fil-t3",
+   "fil-metafisica",
+   "fil-t7"
+  ],
+  "primeros": [
+   "fil-metafisica",
    "fil-t7"
   ]
  },
@@ -4119,6 +4658,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-metafisica",
+   "fil-t4"
+  ],
+  "primeros": [
    "fil-t4"
   ]
  },
@@ -4173,6 +4715,9 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t7",
    "fil-marxismos"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "horkheimer": {
@@ -4197,7 +4742,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-marxismos"
+   "fil-t2-ampliacion",
+   "fil-marxismos",
+   "fil-discriminacion"
   ]
  },
  "whorf": {
@@ -4220,7 +4767,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t4"
   ]
  },
@@ -4247,6 +4794,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
    "fil-t6",
    "fil-marxismos"
   ]
@@ -4269,6 +4817,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
+   "fil-t3",
+   "fil-metafisica",
    "fil-t7"
   ]
  },
@@ -4290,6 +4841,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
+   "fil-t3",
    "fil-grandes-preguntas"
   ]
  },
@@ -4317,7 +4870,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t6"
-  ]
+  ],
+  "primeros": []
  },
  "popper": {
   "name": "Karl Popper",
@@ -4342,10 +4896,19 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
    "fil-t3",
+   "fil-metafisica",
    "fil-t4",
    "fil-t6",
+   "fil-t3-semmelweis",
+   "fil-t5-minimos-maximos",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t3",
+   "fil-t4",
+   "fil-t6"
   ]
  },
  "adorno": {
@@ -4371,9 +4934,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
    "fil-t7",
    "fil-marxismos",
    "fil-montaigne-ensayos"
+  ],
+  "primeros": [
+   "fil-t7"
   ]
  },
  "zambrano": {
@@ -4400,6 +4967,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t3",
    "fil-t6"
   ]
  },
@@ -4430,9 +4998,16 @@ const BIOGRAFIAS = {
    "fil-t1",
    "fil-t2",
    "fil-t2-ciencias",
+   "fil-t2-ampliacion",
    "fil-metafisica",
+   "fil-t2-explicar-beauvoir",
    "fil-grandes-preguntas",
    "fil-marxismos"
+  ],
+  "primeros": [
+   "fil-t2",
+   "fil-t2-ampliacion",
+   "fil-grandes-preguntas"
   ]
  },
  "arendt": {
@@ -4459,7 +5034,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2-ampliacion",
    "fil-t3",
+   "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas"
   ]
@@ -4487,7 +5064,8 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-metafisica"
-  ]
+  ],
+  "primeros": []
  },
  "beauvoir": {
   "name": "Simone de Beauvoir",
@@ -4514,9 +5092,14 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t6",
+   "fil-t2-explicar-beauvoir",
    "fil-t1-filosofia-mujer",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t2"
   ]
  },
  "weil": {
@@ -4567,6 +5150,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-metafisica"
+  ],
+  "primeros": [
+   "fil-metafisica"
   ]
  },
  "camus": {
@@ -4592,7 +5178,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2-ampliacion"
+  ],
+  "primeros": [
+   "fil-t2-ampliacion"
   ]
  },
  "ricoeur": {
@@ -4618,8 +5207,11 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
+   "fil-t3",
    "fil-t5"
-  ]
+  ],
+  "primeros": []
  },
  "shannon": {
   "name": "Claude Shannon",
@@ -4642,6 +5234,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-metafisica",
    "fil-t4"
   ]
  },
@@ -4666,6 +5259,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
    "fil-t3"
   ]
  },
@@ -4692,8 +5286,14 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t1",
+   "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t5",
+   "fil-t6"
   ]
  },
  "kuhn": {
@@ -4720,6 +5320,9 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t3",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-t3"
   ]
  },
  "lyotard": {
@@ -4821,7 +5424,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t2-ampliacion",
    "fil-t6"
   ]
  },
@@ -4849,6 +5452,9 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t6",
+   "fil-t7"
+  ],
+  "primeros": [
    "fil-t7"
   ]
  },
@@ -4927,10 +5533,16 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2-ampliacion",
    "fil-t3",
    "fil-t5",
    "fil-t6",
    "fil-marxismos"
+  ],
+  "primeros": [
+   "fil-t1",
+   "fil-t3",
+   "fil-t5"
   ]
  },
  "wilson": {
@@ -4956,7 +5568,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2-ampliacion"
   ]
  },
  "txillardegi": {
@@ -5004,6 +5616,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t3",
    "fil-t7"
   ]
  },
@@ -5055,6 +5668,9 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t7"
+  ],
+  "primeros": [
    "fil-t7"
   ]
  },
@@ -5174,7 +5790,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-utilidad"
+   "fil-utilidad",
+   "fil-t2-ampliacion",
+   "fil-t5",
+   "fil-t6"
+  ],
+  "primeros": [
+   "fil-t6"
   ]
  },
  "butler": {
@@ -5200,6 +5822,10 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
+   "fil-t6"
+  ],
+  "primeros": [
    "fil-t6"
   ]
  },
@@ -5226,6 +5852,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
    "fil-grandes-preguntas"
   ]
  },
@@ -5272,9 +5899,13 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2",
+   "fil-t1",
+   "fil-t2-ampliacion",
    "fil-metafisica",
    "fil-grandes-preguntas"
+  ],
+  "primeros": [
+   "fil-metafisica"
   ]
  },
  "klein": {
@@ -5341,6 +5972,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2-ampliacion",
    "fil-metafisica"
   ]
  }
