@@ -486,6 +486,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -733,6 +734,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -987,6 +989,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-helenismo",
    "fil-montaigne-ensayos"
   ]
@@ -1014,6 +1017,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5"
   ]
  },
@@ -1039,6 +1043,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-utilidad",
+   "fil-t2",
    "fil-t5",
    "fil-helenismo"
   ]
@@ -1699,6 +1704,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-grandes-preguntas"
   ]
  },
@@ -1853,7 +1859,7 @@ const BIOGRAFIAS = {
   "place": "Pisa (Italia)",
   "role": "físico y astrónomo",
   "idea": "La naturaleza está escrita en lenguaje matemático, y solo la experimentación controlada y la medición permiten conocer sus leyes, no la autoridad de Aristóteles.",
-  "bio": "<p>Galileo Galilei nació en Pisa y fue profesor de matemáticas en Pisa y Padua. En 1609 perfeccionó el telescopio y lo dirigió al cielo: observó las montañas de la Luna, los satélites de Júpiter y las fases de Venus. Estas observaciones apoyaban el sistema de Copérnico. En 1633 la Inquisición lo condenó, le obligó a retractarse y pasó sus últimos años en arresto domiciliario cerca de Florencia.</p>\n<p>Galileo aparece en esta web como una figura clave de la <strong>revolución científica</strong>. Convirtió la <strong>experimentación</strong> y la <strong>matematización</strong> en el fundamento de la ciencia, y a partir de su trabajo se sistematizó el <strong>método hipotético-deductivo</strong>: formular hipótesis, deducir consecuencias y comprobarlas. Su física mecánica y cuantitativa derribó la de Aristóteles y planteó la necesidad de una filosofía nueva, como la de Descartes.</p>",
+  "bio": "<p>Galileo Galilei nació en Pisa y fue profesor de matemáticas en Pisa y Padua. En 1609 perfeccionó el telescopio y lo dirigió al cielo: observó las montañas de la Luna, los satélites de Júpiter y, a finales de 1610, las fases de Venus. Estas observaciones apoyaban el sistema de Copérnico. En 1633 la Inquisición lo condenó, le obligó a retractarse y pasó sus últimos años en arresto domiciliario cerca de Florencia.</p>\n<p>Galileo aparece en esta web como una figura clave de la <strong>revolución científica</strong>. Convirtió la <strong>experimentación</strong> y la <strong>matematización</strong> en el fundamento de la ciencia, y a partir de su trabajo se sistematizó el <strong>método hipotético-deductivo</strong>: formular hipótesis, deducir consecuencias y comprobarlas. Su física mecánica y cuantitativa derribó la de Aristóteles y planteó la necesidad de una filosofía nueva, como la de Descartes.</p>",
   "obras": [
    "El mensajero sideral (1610)",
    "Diálogo sobre los dos máximos sistemas del mundo (1632)",
@@ -2043,6 +2049,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2128,6 +2135,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-spinoza-sistema",
@@ -2392,6 +2401,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t4",
@@ -2574,6 +2584,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t3",
    "fil-metafisica",
    "fil-t5",
@@ -2735,7 +2746,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "herder": {
@@ -3128,6 +3140,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t3"
   ]
  },
@@ -3153,6 +3166,7 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
+   "fil-t2",
    "fil-t6"
   ]
  },
@@ -3229,6 +3243,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-t4"
   ]
@@ -3308,6 +3323,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-t5",
    "fil-t6",
    "fil-grandes-preguntas",
@@ -3335,6 +3351,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-marxismos"
   ]
  },
@@ -3384,7 +3401,8 @@ const BIOGRAFIAS = {
    "fil"
   ],
   "temas": [
-   "fil-t2"
+   "fil-t2",
+   "fil-t2-ciencias"
   ]
  },
  "venn": {
@@ -3851,6 +3869,7 @@ const BIOGRAFIAS = {
   ],
   "temas": [
    "fil-t1",
+   "fil-t2-ciencias",
    "fil-t3"
   ]
  },
@@ -4410,6 +4429,7 @@ const BIOGRAFIAS = {
   "temas": [
    "fil-t1",
    "fil-t2",
+   "fil-t2-ciencias",
    "fil-metafisica",
    "fil-grandes-preguntas",
    "fil-marxismos"
