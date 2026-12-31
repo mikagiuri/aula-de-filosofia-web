@@ -5448,7 +5448,7 @@ const QUIZZES = {
      "Se acepta como ley mientras nadie la haya refutado"
     ],
     "a": 0,
-    "fb": "Tras formular la hipótesis se deducen sus consecuencias y se contrastan con experimentos; si se confirman, pasa a ser ley, y si no, se busca otra."
+    "fb": "Tras formular la hipótesis se deducen sus consecuencias y se contrastan con experimentos; si se cumplen, la hipótesis queda confirmada, de momento, y si no, se corrige o se busca otra."
    },
    {
     "q": "Según Popper, ¿qué ocurre con una teoría que ha superado muchos intentos de refutarla?",
@@ -7991,7 +7991,7 @@ const QUIZZES = {
     "fb": "Los bulos o fake news son noticias inventadas que se propagan a gran velocidad, sobre todo por las redes sociales."
    },
    {
-    "q": "Según los escépticos, ¿qué puede alcanzar la razón?",
+    "q": "Según el escéptico Carnéades, ¿qué puede alcanzar la razón?",
     "o": [
      "Verdades absolutas e inmutables",
      "Opiniones más o menos probables",
@@ -7999,7 +7999,7 @@ const QUIZZES = {
      "El acuerdo de todos tras el diálogo"
     ],
     "a": 1,
-    "fb": "Para los escépticos la razón solo alcanza opiniones más o menos probables, nunca certezas absolutas; por eso proponen suspender el juicio."
+    "fb": "Para Carnéades la razón solo alcanza opiniones más o menos probables, nunca certezas absolutas; pero lo probable basta para vivir y actuar."
    },
    {
     "q": "De todos los tipos de conocimiento, ¿cuál ha alcanzado un prestigio especial, según el texto?",

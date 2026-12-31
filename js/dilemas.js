@@ -131,7 +131,7 @@ const DILEMAS = [
    "¿Qué haces cuando dos expertos se contradicen? ¿Hay un criterio que no sea elegir al que te cae mejor?"
   ],
   "ysi": "¿Y si el estudio dijera lo que tú ya querías creer? Hume advirtió que la razón es «esclava de las pasiones»: ¿confías en la evidencia o en la evidencia que te conviene?",
-  "dato": "En 1847, Ignaz Semmelweis demostró con datos que lavarse las manos reducía las muertes de parturientas de un 18 % a un 2 %. Los médicos de prestigio lo rechazaron durante décadas: la evidencia contradecía su experiencia."
+  "dato": "En 1847, Ignaz Semmelweis mandó a los médicos de su sala lavarse las manos con cal clorurada. En 1844 había muerto de fiebre puerperal el 8,2 % de las madres; en 1848, el 1,27 %. Los médicos de prestigio lo rechazaron durante décadas: la evidencia contradecía su experiencia."
  },
  {
   "subject": "fil",
@@ -176,7 +176,7 @@ const DILEMAS = [
    "unidad": "fil-t2"
   },
   "preguntas": [
-   "Tus células se renuevan casi por completo cada pocos años. ¿Ya has pasado por el dilema sin darte cuenta?",
+   "Muchas células de tu cuerpo se renuevan cada pocos años, pero casi todas tus neuronas duran toda la vida. ¿Has pasado ya, en parte, por el dilema sin darte cuenta?",
    "Si copiaran tu cerebro entero en un ordenador mientras tú sigues vivo, ¿cuál de los dos sería tú? ¿Por qué no los dos?",
    "¿Qué te importa más conservar: tus recuerdos o tu cuerpo? ¿Y qué te dice eso de qué crees que eres?"
   ],

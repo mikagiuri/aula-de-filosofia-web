@@ -49,7 +49,7 @@ const ESQUEMAS_FIL = {
   "block": "F1",
   "tema": "Filosofía · Tema 3",
   "title": "La ciencia y su método",
-  "mermaid": "flowchart TD\n  ci[\"LA CIENCIA\"]:::axis\n  met[\"método hipotético-deductivo\"]:::key\n  h[\"problema, hipótesis, contrastación, ley\"]\n  pop[\"Popper: falsacionismo\"]:::key\n  p1[\"una teoría es científica si puede ser refutada\"]\n  kuhn[\"Kuhn: paradigmas\"]:::key\n  ku[\"ciencia normal, crisis, revolución, nuevo paradigma\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;"
+  "mermaid": "flowchart TD\n  ci[\"LA CIENCIA\"]:::axis\n  met[\"método hipotético-deductivo\"]:::key\n  h[\"problema, hipótesis, contrastación, hipótesis confirmada de momento\"]\n  pop[\"Popper: falsacionismo\"]:::key\n  p1[\"una teoría es científica si puede ser refutada\"]\n  kuhn[\"Kuhn: paradigmas\"]:::key\n  ku[\"ciencia normal, crisis, revolución, nuevo paradigma\"]\n  ci --> met --> h\n  ci --> pop --> p1\n  ci --> kuhn --> ku\nclassDef axis fill:#1f5d5a,color:#fff,stroke:#1f5d5a;\nclassDef key fill:#9a6a22,color:#fff,stroke:#9a6a22;"
  },
  "FIL-T5-01": {
   "subject": "fil",
@@ -565,7 +565,7 @@ Object.assign(ESQUEMAS_FIL["FIL-T3-02"], { v2: {
           "t": "Método hipotético-deductivo",
           "k": true,
           "a": "Galileo",
-          "d": "Problema, hipótesis, consecuencias deducidas y comprobación experimental; si se confirman, ley."
+          "d": "Problema, hipótesis, consecuencias deducidas y comprobación experimental; si se cumplen, hipótesis confirmada, de momento."
         }
       ]
     },
