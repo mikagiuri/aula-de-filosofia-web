@@ -2904,10 +2904,10 @@ const QUIZZES = {
    {
     "q": "¿Qué afirma la idea de que somos «naturaleza y cultura»?",
     "o": [
-     "Que solo nos determinan los genes.",
-     "Que solo nos determina el ambiente.",
-     "Que lo biológico y lo aprendido se entrelazan y ambos nos constituyen.",
-     "Que la cultura no influye en el ser humano."
+     "Que solo nos determinan los genes, vivamos donde vivamos.",
+     "Que solo nos determina el ambiente en que crecemos.",
+     "Que lo biológico y lo aprendido se entrelazan en nosotros.",
+     "Que la cultura no influye en el ser humano, solo lo adorna."
     ],
     "a": 2,
     "fb": "Ni «solo genes» ni «solo ambiente»: naturaleza y cultura se entrelazan."
@@ -2915,10 +2915,10 @@ const QUIZZES = {
    {
     "q": "«Los humanos descendemos del mono.» ¿Es correcto?",
     "o": [
-     "Sí, venimos directamente del chimpancé actual.",
-     "No: humanos y chimpancés compartimos un antepasado común del que ambos evolucionamos.",
-     "Sí, pero solo en Europa.",
-     "No, porque las especies no cambian."
+     "Sí: venimos del chimpancé actual, que dejó de cambiar.",
+     "No: humanos y chimpancés tenemos un antepasado común.",
+     "Sí, pero solo los primeros humanos, no los de hoy.",
+     "No: las especies no cambian, siempre han sido iguales."
     ],
     "a": 1,
     "fb": "No descendemos de los monos actuales; compartimos con ellos un antepasado común."
@@ -2926,10 +2926,10 @@ const QUIZZES = {
    {
     "q": "¿Quién explicó la evolución por selección natural?",
     "o": [
-     "Platón.",
+     "Aristóteles, junto con Platón.",
      "Lamarck en solitario.",
      "Darwin, junto con Wallace.",
-     "Descartes."
+     "Descartes, junto con Galileo."
     ],
     "a": 2,
     "fb": "Darwin y Wallace formularon la evolución por selección natural."
@@ -2937,10 +2937,10 @@ const QUIZZES = {
    {
     "q": "El dualismo sobre el ser humano sostiene que…",
     "o": [
-     "solo existe el cuerpo.",
-     "el ser humano son dos realidades: cuerpo (material) y mente o alma (inmaterial).",
-     "el alma no existe.",
-     "cuerpo y mente son lo mismo que el cerebro."
+     "solo existe el cuerpo, y el alma es un invento.",
+     "somos dos realidades: un cuerpo y una mente o alma.",
+     "el alma es la forma del cuerpo y muere con él.",
+     "cuerpo y mente son lo mismo, visto de dos maneras."
     ],
     "a": 1,
     "fb": "Dualismo (Platón, Descartes): cuerpo material + mente o alma inmaterial."
@@ -2948,10 +2948,10 @@ const QUIZZES = {
    {
     "q": "¿Qué defiende el monismo materialista?",
     "o": [
-     "Que hay un alma inmortal separada del cuerpo.",
+     "Que hay un alma inmortal que sigue viva sin el cuerpo.",
      "Que solo existe el cuerpo y la mente es actividad del cerebro.",
-     "Que la realidad es solo espiritual.",
-     "Que el cuerpo es una cárcel del alma."
+     "Que la realidad es solo espiritual y el cuerpo, una apariencia.",
+     "Que el cuerpo es una cárcel de la que el alma quiere salir."
     ],
     "a": 1,
     "fb": "Para el monismo materialista solo hay cuerpo: la mente es actividad cerebral."
@@ -2959,10 +2959,10 @@ const QUIZZES = {
    {
     "q": "¿Qué es el etnocentrismo?",
     "o": [
-     "Comprender cada cultura en su contexto.",
-     "Juzgar otras culturas desde la propia, como si fuera la única válida.",
-     "Rechazar la propia cultura.",
-     "Estudiar la evolución humana."
+     "Comprender cada cultura en su contexto, sin juzgarla.",
+     "Juzgar otras culturas con la medida de la propia.",
+     "Rechazar la propia cultura por creerla inferior.",
+     "Estudiar cómo ha cambiado una etnia con el tiempo."
     ],
     "a": 1,
     "fb": "Etnocentrismo: tomar la propia cultura como medida de todas las demás."
@@ -2970,10 +2970,10 @@ const QUIZZES = {
    {
     "q": "El relativismo cultural propone…",
     "o": [
-     "jerarquizar las culturas de mejor a peor.",
-     "comprender cada cultura en su contexto, sin considerarla superior ni inferior.",
-     "imponer una cultura universal.",
-     "negar que existan las culturas."
+     "ordenar las culturas de mejor a peor, según su técnica.",
+     "comprender cada cultura en su contexto, sin jerarquías.",
+     "extender a todos los pueblos una sola cultura universal.",
+     "negar que haya diferencias entre unas culturas y otras."
     ],
     "a": 1,
     "fb": "Relativismo cultural: comprender cada cultura en su contexto (aunque plantea el límite de «¿todo vale?»)."
@@ -2981,10 +2981,10 @@ const QUIZZES = {
    {
     "q": "El «barco de Teseo», al que se le cambian todas las tablas, ilustra el problema de…",
     "o": [
-     "la evolución de las especies.",
-     "la identidad personal: qué me hace seguir siendo «yo» pese a los cambios.",
-     "la diferencia entre mito y logos.",
-     "la existencia de Dios."
+     "la evolución: cómo unas especies salen de otras.",
+     "la identidad: qué me hace seguir siendo yo si todo cambia.",
+     "la diferencia entre el mito, que cuenta, y el logos, que da razones.",
+     "la existencia de Dios como constructor del mundo."
     ],
     "a": 1,
     "fb": "Es el clásico problema de la identidad personal a través del cambio."
@@ -2993,12 +2993,144 @@ const QUIZZES = {
     "q": "¿Qué diferencia hay entre hominización y humanización?",
     "o": [
      "Hominización es el proceso biológico; humanización, el proceso cultural.",
-     "Son lo mismo.",
-     "La humanización es biológica.",
-     "No hay diferencia."
+     "Ninguna: son dos nombres del mismo proceso biológico.",
+     "Hominización es el proceso cultural; humanización, el proceso biológico.",
+     "La hominización le ocurre a cada persona; la humanización, a la especie."
     ],
     "a": 0,
     "fb": "La hominización es biológica y la humanización cultural."
+   },
+   {
+    "q": "Tres personas explican de dónde sacan lo que dicen del ser humano. Una: «Dios lo ha revelado». Otra: «Este argumento lo sostiene». Otra: «Se ha comprobado observando». ¿Qué visiones son, por orden?",
+    "o": [
+     "Religiosa, científica y filosófica.",
+     "Religiosa, filosófica y científica.",
+     "Filosófica, religiosa y científica.",
+     "Científica, filosófica y religiosa."
+    ],
+    "a": 1,
+    "fb": "La visión religiosa se apoya en la fe y en una revelación; la filosófica, en la razón y los argumentos; la científica, en la observación y el experimento."
+   },
+   {
+    "q": "Suspendes y piensas: «La nota ya no depende de mí; cómo reacciono, sí». ¿Qué idea de los estoicos es?",
+    "o": [
+     "El eterno retorno.",
+     "La gracia divina.",
+     "La voluntad de poder.",
+     "La libertad interior."
+    ],
+    "a": 3,
+    "fb": "Para los estoicos solo importa lo que depende de nosotros: lo que pensamos y cómo reaccionamos. Eso no nos lo puede quitar nadie."
+   },
+   {
+    "q": "¿Qué defiende Lutero con la expresión sola fide?",
+    "o": [
+     "Que nos salva la fe, no las buenas obras ni la Iglesia.",
+     "Que la fe y la razón llegan siempre a la misma verdad.",
+     "Que solo la Iglesia puede leer y explicar la Biblia.",
+     "Que el ser humano se salva él solo, sin ayuda de Dios."
+    ],
+    "a": 0,
+    "fb": "Sola fide significa «solo la fe». Para Lutero, cada creyente está a solas ante Dios y lee la Biblia por su cuenta."
+   },
+   {
+    "q": "Para Pico della Mirandola, los seres humanos estamos «en medio». ¿Qué quiere decir?",
+    "o": [
+     "Que vivimos en el centro del universo y todo gira alrededor.",
+     "Que hay que evitar los extremos, como enseña Aristóteles.",
+     "Que podemos subir hacia lo divino o bajar hacia lo animal.",
+     "Que somos mitad cuerpo y mitad alma, a partes iguales."
+    ],
+    "a": 2,
+    "fb": "Para Pico no nacemos hechos: elegimos en qué nos convertimos. Ahí ve el humanismo la dignidad del ser humano."
+   },
+   {
+    "q": "Según Spinoza, ¿por qué creemos que elegimos libremente lo que queremos?",
+    "o": [
+     "Porque nuestra alma queda fuera de las leyes de la naturaleza.",
+     "Porque conocemos nuestros deseos, pero no sus causas.",
+     "Porque el deber nos exige suponer que somos libres.",
+     "Porque Dios nos creó libres para poder juzgarnos después."
+    ],
+    "a": 1,
+    "fb": "Es el determinismo de Spinoza: sabemos qué queremos, pero no por qué lo queremos, y por eso nos creemos libres."
+   },
+   {
+    "q": "¿Cuándo es libre una persona, según Spinoza?",
+    "o": [
+     "Cuando entiende por la razón las causas de lo que siente.",
+     "Cuando hace en cada momento lo que más le apetece.",
+     "Cuando elige sin que ninguna causa influya en su decisión.",
+     "Cuando rompe con los valores que ha recibido de otros."
+    ],
+    "a": 0,
+    "fb": "Quien entiende por qué siente lo que siente deja de sufrirlo y empieza a actuar por sí mismo. Para Spinoza, elegir sin causas es imposible."
+   },
+   {
+    "q": "¿Por qué el positivismo de Comte no es lo mismo que el ateísmo?",
+    "o": [
+     "Porque acepta la revelación donde la ciencia no llega.",
+     "Porque demuestra con experimentos que Dios existe.",
+     "Porque solo estudia la sociedad, no la naturaleza.",
+     "Porque deja fuera la pregunta por Dios, sin responderla."
+    ],
+    "a": 3,
+    "fb": "Para el positivista, esa pregunta no se puede comprobar. El ateo, en cambio, sí la responde: dice que Dios no existe."
+   },
+   {
+    "q": "Alguien dice: «Siempre ha habido ricos y pobres; es natural y no se puede cambiar». ¿Cómo llamaría Marx a esta idea?",
+    "o": [
+     "Alienación.",
+     "Ideología.",
+     "Nihilismo.",
+     "Panteísmo."
+    ],
+    "a": 1,
+    "fb": "La ideología hace ver la opresión como algo natural que no se puede cambiar. Para Marx, sale de cómo está organizada la sociedad."
+   },
+   {
+    "q": "¿Qué quiere decir que, para Freud, el yo no manda en su propia casa?",
+    "o": [
+     "Que la sociedad decide por nosotros dónde y cómo vivimos.",
+     "Que el cuerpo es una máquina que la mente no puede mover.",
+     "Que nos mueven deseos de los que no nos damos cuenta.",
+     "Que Dios conoce nuestros pensamientos mejor que nosotros."
+    ],
+    "a": 2,
+    "fb": "Para Freud, la mayor parte de la mente es el inconsciente. Ni la conciencia ni la razón son ya el centro, como lo eran para Descartes."
+   },
+   {
+    "q": "Freud llama «ilusión» a la religión. ¿Qué quiere decir con esa palabra?",
+    "o": [
+     "Que es un error que la ciencia ya ha refutado.",
+     "Que la inventaron los poderosos para mandar mejor.",
+     "Que es un sueño que se repite en todos los pueblos.",
+     "Que nace del deseo de sentirnos protegidos."
+    ],
+    "a": 3,
+    "fb": "Ilusión no es lo mismo que error: la palabra dice de dónde sale la creencia, no si es falsa."
+   },
+   {
+    "q": "¿Qué falla en la frase «la especie mutó porque lo necesitaba»?",
+    "o": [
+     "Las mutaciones ocurren al azar, no por necesidad.",
+     "Las especies no cambian: siempre han sido iguales.",
+     "Las mutaciones siempre hacen daño, nunca ayudan.",
+     "Los rasgos no se heredan: se consiguen con el uso."
+    ],
+    "a": 0,
+    "fb": "La mutación es azar. Lo que no es azar es la selección natural: los cambios que ayudan a vivir y a tener crías se extienden más."
+   },
+   {
+    "q": "«En la naturaleza gana el más fuerte; por eso es justo que mande el más fuerte.» ¿Qué error hay aquí?",
+    "o": [
+     "Confunde lo que se hereda con lo que se aprende.",
+     "Juzga las demás culturas desde la propia.",
+     "Pasa de lo que es a lo que debe ser.",
+     "Cree que los animales pueden decidir como nosotros."
+    ],
+    "a": 2,
+    "fb": "Que algo sea natural no basta para que sea bueno. Suele llamarse falacia naturalista, y en ella cae el darwinismo social."
    }
   ]
  },
@@ -3009,10 +3141,10 @@ const QUIZZES = {
    {
     "q": "El racionalismo sostiene que la fuente principal del conocimiento es…",
     "o": [
-     "la experiencia sensible.",
-     "la razón, e incluso hay ideas innatas.",
-     "la tradición.",
-     "la revelación religiosa."
+     "la experiencia que nos dan los sentidos.",
+     "la razón, que además tiene ideas innatas.",
+     "la tradición que recibimos de los mayores.",
+     "la revelación que recogen los textos sagrados."
     ],
     "a": 1,
     "fb": "Racionalismo (Descartes): la razón es la fuente principal y existen ideas innatas."
@@ -3021,9 +3153,9 @@ const QUIZZES = {
     "q": "Según el empirismo, la mente al nacer es…",
     "o": [
      "una «tabula rasa» que la experiencia va llenando.",
-     "un almacén de ideas innatas.",
-     "incapaz de conocer nada.",
-     "idéntica a la de los animales."
+     "un almacén de ideas innatas que hay que ir recordando.",
+     "incapaz de conocer nada hasta que aprende a razonar.",
+     "idéntica a la de los animales, que solo tienen instintos."
     ],
     "a": 0,
     "fb": "Empirismo (Locke, Hume): tabula rasa; todo conocimiento procede de la experiencia."
@@ -3031,10 +3163,10 @@ const QUIZZES = {
    {
     "q": "¿Qué propuso Kant (criticismo) ante el racionalismo y el empirismo?",
     "o": [
-     "Rechazar los dos por completo.",
-     "Que solo vale la experiencia.",
-     "Una síntesis: conocemos con los datos de la experiencia y las estructuras de la razón.",
-     "Que solo vale la razón pura."
+     "Rechazar los dos por completo y volver a la fe.",
+     "Que solo vale la experiencia: la razón no aporta nada propio.",
+     "Una síntesis: la experiencia da los datos y la razón los ordena.",
+     "Que solo vale la razón pura, porque los sentidos siempre nos engañan."
     ],
     "a": 2,
     "fb": "Kant: la materia del conocimiento viene de la experiencia; la forma la pone el sujeto."
@@ -3042,10 +3174,10 @@ const QUIZZES = {
    {
     "q": "¿Qué son las «ideas innatas»?",
     "o": [
-     "Ideas aprendidas en la escuela.",
-     "Ideas que la razón poseería desde el nacimiento; el empirismo las niega.",
-     "Ideas siempre falsas.",
-     "Ideas que vienen de los sentidos."
+     "Ideas aprendidas en los primeros años de escuela.",
+     "Ideas que la razón tendría ya al nacer.",
+     "Ideas falsas que la experiencia acaba corrigiendo.",
+     "Ideas que nos llegan a través de los sentidos."
     ],
     "a": 1,
     "fb": "Ideas innatas: defendidas por el racionalismo, negadas por el empirismo."
@@ -3053,10 +3185,10 @@ const QUIZZES = {
    {
     "q": "¿Qué caracteriza a la «posverdad»?",
     "o": [
-     "Que los hechos pesan más que las emociones.",
-     "Que las emociones y las creencias personales pesan más que los hechos al formar la opinión.",
-     "Que ya no existe la mentira.",
-     "Que la ciencia siempre acierta."
+     "Que los hechos pesan más que las emociones y las creencias.",
+     "Que las emociones y las creencias pesan más que los hechos.",
+     "Que ya no existe la mentira, porque todo se puede comprobar.",
+     "Que la ciencia siempre acierta y nadie se atreve a discutirla."
     ],
     "a": 1,
     "fb": "Posverdad: las emociones y las creencias pesan más que los hechos objetivos."
@@ -3064,10 +3196,10 @@ const QUIZZES = {
    {
     "q": "La verdad como «correspondencia» dice que es verdadero…",
     "o": [
-     "lo que encaja con lo que ya sé.",
-     "lo que se corresponde con la realidad, con los hechos.",
-     "lo que cree la mayoría.",
-     "lo que me hace sentir bien."
+     "lo que encaja con lo que yo ya sabía.",
+     "lo que se corresponde con los hechos.",
+     "lo que cree la mayoría de la gente.",
+     "lo que resulta útil cuando se pone en práctica."
     ],
     "a": 1,
     "fb": "Verdad como correspondencia: coincidencia entre lo que se afirma y la realidad."
@@ -3075,10 +3207,10 @@ const QUIZZES = {
    {
     "q": "En ciencia, una hipótesis es…",
     "o": [
-     "una ley ya demostrada.",
-     "una respuesta provisional a un problema, que debe poder comprobarse.",
-     "una opinión sin importancia.",
-     "una verdad revelada."
+     "una ley ya demostrada que nadie puede discutir.",
+     "una respuesta provisional que debe poder comprobarse.",
+     "una opinión personal que no hace falta comprobar.",
+     "una verdad que se acepta porque la dice una autoridad."
     ],
     "a": 1,
     "fb": "Hipótesis: respuesta provisional que se pone a prueba con la experiencia."
@@ -3086,10 +3218,10 @@ const QUIZZES = {
    {
     "q": "Según Popper, una teoría es científica si…",
     "o": [
-     "nadie puede discutirla.",
-     "puede ponerse a prueba y, en principio, refutarse (falsarse).",
-     "la creen muchos científicos.",
-     "es muy antigua."
+     "está tan demostrada que nadie puede discutirla.",
+     "puede ponerse a prueba y podría ser refutada.",
+     "la aceptan casi todos los científicos de su época.",
+     "explica cualquier cosa que pueda ocurrir."
     ],
     "a": 1,
     "fb": "Criterio de falsación (Popper): lo científico debe poder someterse a prueba y, en principio, refutarse."
@@ -3098,9 +3230,9 @@ const QUIZZES = {
     "q": "¿Qué es el sesgo de confirmación?",
     "o": [
      "Tender a buscar y creer lo que confirma nuestras ideas.",
-     "Aceptar cualquier dato.",
-     "Dudar de todo.",
-     "Cambiar de opinión a menudo."
+     "Aceptar cualquier dato, venga de donde venga.",
+     "Dudar de todo, incluso de lo que está bien probado.",
+     "Cambiar de opinión cada vez que aparece un dato nuevo en contra."
     ],
     "a": 0,
     "fb": "El sesgo de confirmación refuerza lo que ya creemos."
@@ -3230,10 +3362,10 @@ const QUIZZES = {
    {
     "q": "El «problema mente-cuerpo» pregunta por…",
     "o": [
-     "cómo cuidar el cuerpo.",
+     "cómo cuidar el cuerpo para que la mente funcione mejor.",
      "la relación entre lo físico (cerebro) y lo mental (conciencia).",
-     "el origen del universo.",
-     "la existencia de Dios."
+     "qué parte del cerebro se encarga de cada movimiento del cuerpo.",
+     "si el cuerpo de los seres humanos procede del de otros animales."
     ],
     "a": 1,
     "fb": "Es la cuestión de cómo se relacionan lo material y lo mental."
@@ -3241,10 +3373,10 @@ const QUIZZES = {
    {
     "q": "El dualismo sostiene que el ser humano es…",
     "o": [
-     "solo cuerpo.",
-     "dos realidades distintas: cuerpo (material) y mente/alma (inmaterial).",
-     "solo mente.",
-     "una máquina."
+     "solo cuerpo: lo que llamamos mente es actividad del cerebro.",
+     "dos realidades distintas: el cuerpo y la mente o alma.",
+     "solo mente: el cuerpo es una apariencia que ella produce.",
+     "una máquina, sin nada dentro que piense ni que sienta."
     ],
     "a": 1,
     "fb": "Dualismo (Platón, Descartes): cuerpo y alma/mente son realidades distintas."
@@ -3252,10 +3384,10 @@ const QUIZZES = {
    {
     "q": "Para Descartes, la mente es…",
     "o": [
-     "una parte del cuerpo.",
-     "«res cogitans», cosa que piensa, distinta del cuerpo (res extensa).",
-     "una ilusión.",
-     "el cerebro sin más."
+     "una parte más del cuerpo, como el corazón o los pulmones.",
+     "una cosa que piensa (res cogitans), distinta del cuerpo.",
+     "una ilusión: al buscarla solo aparecen percepciones sueltas.",
+     "la forma del cuerpo, que muere cuando el cuerpo muere."
     ],
     "a": 1,
     "fb": "Descartes distingue la res cogitans (mente) de la res extensa (cuerpo)."
@@ -3263,10 +3395,10 @@ const QUIZZES = {
    {
     "q": "El monismo materialista afirma que…",
     "o": [
-     "solo existe el alma.",
+     "solo existe el alma; el cuerpo es una apariencia suya.",
      "solo existe la materia; la mente es actividad del cerebro.",
-     "mente y cuerpo son mundos separados.",
-     "nada existe."
+     "mente y cuerpo son dos mundos separados que no se tocan.",
+     "existe la materia, pero la mente puede seguir viviendo sin ella."
     ],
     "a": 1,
     "fb": "Para el materialismo no hay alma separada: lo mental es actividad cerebral."
@@ -3274,10 +3406,10 @@ const QUIZZES = {
    {
     "q": "La expresión «el fantasma en la máquina» (Ryle) critica…",
     "o": [
-     "el materialismo.",
+     "el materialismo moderno.",
      "el dualismo mente-cuerpo.",
-     "la ciencia.",
-     "el empirismo."
+     "la confianza en la ciencia.",
+     "el empirismo de Locke."
     ],
     "a": 1,
     "fb": "Ryle ridiculiza el dualismo: no hay un «yo» inmaterial pilotando el cuerpo."
@@ -3286,9 +3418,9 @@ const QUIZZES = {
     "q": "Para Aristóteles, el ser humano es…",
     "o": [
      "un animal racional y político (zoon politikon).",
-     "un alma caída en el cuerpo.",
-     "una máquina pensante.",
-     "pura voluntad."
+     "un alma caída en un cuerpo que es su cárcel.",
+     "una máquina que piensa y que obedece a sus instintos.",
+     "una voluntad que crea sus propios valores."
     ],
     "a": 0,
     "fb": "Aristóteles: animal racional que solo se realiza en comunidad (animal político)."
@@ -3296,10 +3428,10 @@ const QUIZZES = {
    {
     "q": "«La existencia precede a la esencia» es la tesis de…",
     "o": [
-     "Platón.",
+     "el idealismo de Platón.",
      "el existencialismo de Sartre.",
-     "Descartes.",
-     "el cristianismo."
+     "el racionalismo de Descartes.",
+     "el cristianismo de san Agustín."
     ],
     "a": 1,
     "fb": "Sartre: no hay naturaleza humana fija; nos hacemos con nuestras elecciones."
@@ -3307,10 +3439,10 @@ const QUIZZES = {
    {
     "q": "Para Marx, lo que define al ser humano es…",
     "o": [
-     "el alma inmortal.",
-     "el trabajo y las relaciones sociales (ser social).",
-     "la razón pura.",
-     "los instintos."
+     "el alma inmortal que Dios le ha dado.",
+     "el trabajo y las relaciones sociales.",
+     "la razón pura, igual en todas las épocas.",
+     "los instintos que no puede controlar."
     ],
     "a": 1,
     "fb": "Marx: somos seres sociales definidos por el trabajo y las relaciones de producción."
@@ -3318,7 +3450,7 @@ const QUIZZES = {
    {
     "q": "«No se nace mujer, se llega a serlo» es una frase de…",
     "o": [
-     "Nietzsche.",
+     "Friedrich Nietzsche.",
      "Simone de Beauvoir.",
      "Kant.",
      "Aristóteles."
@@ -3329,10 +3461,10 @@ const QUIZZES = {
    {
     "q": "El «barco de Teseo» ilustra el problema de…",
     "o": [
-     "la existencia de Dios.",
+     "la existencia de Dios y su relación con el mundo.",
      "la identidad personal a través del cambio.",
-     "el origen del lenguaje.",
-     "la libertad."
+     "el origen del lenguaje en la especie humana.",
+     "la libertad ante unas leyes que no hemos elegido."
     ],
     "a": 1,
     "fb": "Si cambian todas las piezas, ¿sigue siendo el mismo? Es el problema de la identidad."
@@ -9664,6 +9796,61 @@ const QUIZZES = {
     ],
     "a": 3,
     "fb": "El valor es el medio entre la cobardía (defecto) y la temeridad (exceso)."
+   },
+   {
+    "q": "¿Qué pregunta hace Nietzsche sobre la moral?",
+    "o": [
+     "Qué norma podría querer todo el mundo como ley universal.",
+     "Qué acción da más felicidad a más personas.",
+     "De dónde salen los valores y a quién le convienen.",
+     "Cuál es el término medio entre dos extremos en cada caso."
+    ],
+    "a": 2,
+    "fb": "No propone otra norma: sospecha de la moral recibida e investiga su origen. Por eso se le llama «maestro de la sospecha»."
+   },
+   {
+    "q": "En la moral de señores que describe Nietzsche, ¿qué significa «malo»?",
+    "o": [
+     "Lo que desobedece un mandato divino.",
+     "Lo bajo, lo débil, lo que no es como ellos.",
+     "Lo que hace daño a una persona inocente.",
+     "Lo que nadie podría querer como ley universal."
+    ],
+    "a": 1,
+    "fb": "Los señores llaman «bueno» a lo que ellos son. «Malo» es solo lo contrario, y llega después, casi de pasada."
+   },
+   {
+    "q": "Alguien no consigue entrar en un equipo y dice: «Mejor. Los que compiten son mala gente». ¿Qué idea de Nietzsche ilustra?",
+    "o": [
+     "El superhombre, que crea valores nuevos por sí mismo.",
+     "La transvaloración, que dice sí a la vida.",
+     "La moral de señores, que se afirma sin mirar a nadie.",
+     "El resentimiento, que se convierte en juicio moral."
+    ],
+    "a": 3,
+    "fb": "No dice solo que las uvas estén verdes, como la zorra de Esopo: llama malos a quienes tienen lo que no puede tener."
+   },
+   {
+    "q": "¿Qué quiere decir Nietzsche con «Dios ha muerto»?",
+    "o": [
+     "Que la fe que sostenía los valores ha perdido su fuerza.",
+     "Que él ha demostrado con argumentos que Dios no existe.",
+     "Que la Iglesia de su época ya no tiene sacerdotes.",
+     "Que ya podemos hacer cualquier cosa sin pensar en nadie."
+    ],
+    "a": 0,
+    "fb": "No es una prueba sobre la existencia de Dios. Habla de lo que ocurre con unos valores cuando desaparece la fe que los sostenía."
+   },
+   {
+    "q": "¿Qué es el nihilismo para Nietzsche?",
+    "o": [
+     "La meta a la que debe llegar toda persona libre.",
+     "La moral de los señores de la Antigüedad.",
+     "Una crisis que hay que atravesar para crear valores.",
+     "Un error de lógica que se corrige con buenos argumentos."
+    ],
+    "a": 2,
+    "fb": "En el nihilismo nada parece valer nada. Para Nietzsche es una crisis, no un destino: la salida es crear valores que digan «sí» a la vida."
    }
   ]
  },
